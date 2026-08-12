@@ -36,6 +36,7 @@ A task is complete only when:
 | `audit-framework/` | Core model and lock protocol |
 | `templates/` | Reusable audit / evidence / postmortem cards |
 | `proxy-examples/` | Fictional scenarios for demos |
+| `PROXY_AUDITWORKFLOW.md` | End-to-end gate walk-through (document assembly proxy) |
 
 ## Privacy
 
